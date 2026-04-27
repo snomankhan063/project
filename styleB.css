@@ -1,0 +1,42 @@
+body {
+    font-family: Tahoma;
+    font-size: 40px;
+    margin: 0;
+}
+
+/* container behavior */
+.box {
+    width: 100px;
+    height: 150px;
+
+    display: inline-block;
+    margin-right: 10px;
+
+    background-color: #eeeff2;
+    border-left: 10px dotted #D0D0FF;
+
+    padding-left: 10px;
+}
+
+/* prevent wrapping */
+body {
+    white-space: nowrap;
+}
+
+/* hover effect */
+.box:hover {
+    background-color: yellow;
+    color: goldenrod;
+    cursor: pointer;
+}
+
+/* last box F (bottom right) */
+.last {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+}
+
+.box{
+    display: inline-block;
+}
